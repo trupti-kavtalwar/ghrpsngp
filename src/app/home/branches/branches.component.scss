@@ -1,0 +1,73 @@
+@import "src/styles.scss";
+.branches {
+
+  &::before {
+    content: "";
+    position: absolute;
+    background-image: url("https://rgicdn.s3.ap-south-1.amazonaws.com/landingpage-new/images/ghrps-ngp/ghrpsngp25/home/roket-green.webp");
+    background-repeat: no-repeat;
+    background-size: contain;
+
+    height: 70px;
+    width: 70px;
+    top: 17%;
+    left: -11% !important;
+
+    animation: smoothGrowBlurLoop 4s ease-in-out infinite;
+  }
+
+  .our-branches {
+    .our-branches-div {
+
+      .our-branches-img {
+        position: relative;
+        overflow: hidden;
+
+        img {
+          border-top-left-radius: 20px;
+          border-top-right-radius: 20px;
+          display: block;
+          width: 100%;
+        }
+
+        &::before {
+          content: "";
+          position: absolute;
+          inset: 0;
+          background: linear-gradient(
+            180deg,
+            rgba(0, 0, 0, 0) 80%,
+            #000 100%
+          );
+        }
+
+        &::after {
+          content: "";
+          position: absolute;
+          bottom: 0;
+          left: 10%;
+          height: 40px;
+          width: 80px;
+          background-image: url("https://rgicdn.s3.ap-south-1.amazonaws.com/raisoni/rgi/images/identity/white-group-identity.webp");
+          background-repeat: no-repeat;
+          background-size: 100%;
+          background-position: bottom;
+          z-index: 1;
+        }
+      }
+
+      .our-branches-text {
+        padding: 10px;
+        margin: 0.5rem 0;
+        border-bottom: 2px solid $skyblue-color;
+        h4{
+             font-weight: 600!important;
+        }
+      }
+    }
+  }
+}
+.swiper-wrapper {
+   
+    justify-content: center;
+}

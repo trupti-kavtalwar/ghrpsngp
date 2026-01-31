@@ -1,0 +1,17 @@
+<section class="section-lg pb-0">
+  <div class="container">
+   <div #counterSection class="stats-wrapper">
+  <div class="stat-box" *ngFor="let stat of stats; let i = index">
+    <h2>
+      {{ stat.display | number }}
+      <span>{{ stat.suffix }}</span>
+    </h2>
+    <h5 class="fw-bold text-white">{{ stat.label }}</h5>
+
+    <div class="divider" *ngIf="i < stats.length - 1"></div>
+  </div>
+</div>
+
+  </div>
+</section>
+

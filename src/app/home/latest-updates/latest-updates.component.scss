@@ -1,0 +1,33 @@
+.latest-update {
+    .nav {
+        margin: 0;
+        padding: 0;
+        border-radius: 10px;
+        border: 1px solid #5c0f8b;
+        display: inline-flex;
+        overflow: hidden;
+        border-radius: 50px;
+
+        .nav-link {
+            margin: 0;
+            padding: 1rem;
+            border: none;
+            border-radius: 0;
+            color: #000;
+            display: block;
+            width: 100%;
+            font-weight: 600;
+            border-right: 1px solid #d2dbff;
+        }
+
+        .nav-link.active {
+            background: linear-gradient(134deg, #5c0f8b 40%, #0099a8 100%) !important;
+            color: #fff;
+        }
+    }
+}
+
+.swiper-update-news {
+    width: 100%;
+    overflow: hidden;
+}

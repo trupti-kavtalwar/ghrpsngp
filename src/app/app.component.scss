@@ -1,0 +1,50 @@
+.loader-overlay {
+  position: fixed;
+  inset: 0;
+  background: #0099a8;
+  // background: linear-gradient(to bottom right, #009aa8a1, #5b0f8bab);
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loadCon {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.35);
+  backdrop-filter: blur(4px);
+  scale: 4;
+  opacity: 0;
+  display: none;
+  box-shadow: 0 0 30px rgba(0,0,0,0.1);
+}
+
+.inner1 {
+  width: 78%;
+  height: 78%;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.45);
+  border: 0 solid #fff;
+  margin: auto;
+  transform: scale(0);
+}
+
+.inner2 {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  overflow: hidden;
+}
+
+.loader-logo {
+  width: 220px;    
+  object-fit: contain; /* 🔥 Crisp Logo */
+  transform: scale(0); /* animation सुरु होण्यापूर्वी hidden */
+}

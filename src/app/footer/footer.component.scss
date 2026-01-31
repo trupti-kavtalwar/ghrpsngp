@@ -1,0 +1,123 @@
+.sticky-bar ul li .st-label {
+  margin-left: 4px;
+  font-size: 0.85rem;
+}
+
+.mail_custom {
+  .sticky-bar ul li:last-child {
+    margin-left: 3px;
+
+    &:hover {
+      margin-left: -81px;
+    }
+  }
+}
+
+.enquiry-modal {
+  &:hover {
+
+    color: #fff;
+  }
+}
+
+
+.trigger_popup .modal {
+
+  z-index: 9999;
+
+}
+
+
+.sticky-bar {
+  display: block;
+  top: 50%;
+  right: -133px;
+  position: fixed;
+  z-index: 99;
+  width: 184px;
+
+
+}
+
+.int-sticky-bar {
+  width: 200px;
+  right: -170px;
+
+  @media screen and (min-width:1601px) {
+    right: -164px;
+  }
+}
+
+.filter-div {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: 0 auto;
+  text-align: center;
+  padding-bottom: 0.65rem;
+
+}
+
+.floating-tab {
+  position: fixed;
+  top: 400px;
+  right: 0;
+  background-color: #5C0F8B;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 5px;
+  font-size: 1rem !important;
+  z-index:1;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+@media screen and (min-width:1601px) {
+      top: 610px;
+}
+  span {
+    font-size: 0.9rem;
+    color: #fff !important;
+  }
+
+  &:hover {
+    background-color: #0099A8; // lighter background on hover
+    transform: scale(1.05);
+
+    span {
+      font-weight: 800;
+    }
+  }
+
+  .tab-label {
+    color: #fff; // always white text
+    text-decoration: none;
+    font-size: 0.9rem !important;
+  }
+}
+
+/* Mobile view (320px – 767px) */
+@media screen and (max-width: 767px) and (min-width: 320px) {
+  .floating-tab {
+    top: 535px;
+
+  }
+}
+
+.social-links a {
+  position: relative;
+  display: inline-block;
+  margin: 0px 2px 3px 0px;
+  width: 32px;
+  height: 32px;
+  line-height: 30px;
+  color: #fff;
+  border: 1px solid #1da5a8;
+  border-radius: 50%;
+  font-size: 13px;
+  text-align: center;
+  transition: all 500ms ease;
+  -webkit-transition: all 500ms ease;
+  -ms-transition: all 500ms ease;
+  -o-transition: all 500ms ease;
+  -moz-transition: all 500ms ease;
+}

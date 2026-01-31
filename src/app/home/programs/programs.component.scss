@@ -1,0 +1,72 @@
+@import "src/styles.scss";
+.prog-sec {
+    @extend .bg-gradient;
+    .swiper-slide:nth-child(2n) {
+        margin-top: 80px;
+    }
+
+    .prog-item {
+        border: 1px solid $purple-color;
+        border-radius: 1.3rem;
+        text-align: center;
+        background: $white-color;
+         transition: 0.6s;
+        .prog-img {
+            position: relative;
+            padding: 1rem 1rem 0;
+            img {
+
+                border-radius: 1rem;
+
+            }
+
+            &:before {
+                position: absolute;
+                left: 1px;
+                bottom: -2px;
+                content: "";
+                height: 40px;
+                right: 1px;
+                background-image: url(https://validthemes.net/site-template/learna/assets/img/shape/69.png);
+                background-size: cover;
+                background-repeat: no-repeat;
+                background-position: bottom center;
+            }
+        }
+
+        .prog-content {
+            padding: 1rem;
+
+            h4 {
+                color: $purple-color;
+            }
+
+            p {
+                background: $skyblue-color;
+                padding: 0.3rem 1rem;
+                color: #fff;
+                display: inline-block;
+                border-radius: 5rem;
+               margin-bottom: 0.6rem;
+            }
+
+            h6 {
+                color: #000;
+                i {
+                    color: $purple-color;
+                }
+            }
+        }
+
+         &:hover{
+        transform: scale(0.97);
+        box-shadow: 0px 0px 10px #00000059;
+        .prog-content{
+            h5{
+                background-color: #5c0f8b;
+            }
+        }
+    }
+    }
+}
+

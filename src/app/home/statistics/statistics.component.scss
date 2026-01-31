@@ -1,0 +1,53 @@
+@import "src/styles.scss";
+
+.stats-wrapper {
+  background: linear-gradient(134deg, $purple-color 40%, $skyblue-color 100%);
+  border-radius: 1.5rem;
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: $white-color;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-box {
+  text-align: center;
+  flex: 1;
+  position: relative;
+
+  h2 {
+    font-size: 2.8rem;
+    font-weight: 600;
+    color: $white-color;
+    @media screen and (min-width:1601px){
+      font-size: 3rem;
+    }
+    span {
+      font-size: 2rem;
+    }
+  }
+  h5{
+    width: 60%;
+    margin: auto;
+    margin-top: 1rem;
+  }
+
+}
+
+.divider {
+  position: absolute;
+  right: 0;
+  top: 20%;
+  height: 60%;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .divider {
+    display: none;
+  }
+}

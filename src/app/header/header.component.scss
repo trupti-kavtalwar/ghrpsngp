@@ -1,0 +1,7 @@
+header .navbar .navbar-brand img {
+    filter: brightness(0) invert(1);
+    width: 200px;
+    @media screen and (min-width:1601px) {
+            width: 300px;
+    }
+}
